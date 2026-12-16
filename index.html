@@ -301,7 +301,8 @@
 <style>
 .hero-logo{display:block;width:clamp(150px,44vw,220px);height:auto;aspect-ratio:1;margin:0 auto 28px;border-radius:50%}
 .logo-fly{position:fixed;left:0;top:0;z-index:901;border-radius:50%;pointer-events:none;transform-origin:0 0;margin:0}
-@media (min-width:390px) and (max-width:899px){.nav-inner{position:relative}.nav-inner>a[aria-label]{position:absolute;left:50%;transform:translateX(-50%);display:flex}}
+.nav-inner>a[aria-label]{order:-1;display:flex;margin-right:auto}
+@media (min-width:900px){.nav .nav-inner{grid-template-columns:auto 1fr auto}}
 </style>
 <script>
 (function(){
