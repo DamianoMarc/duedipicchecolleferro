@@ -82,7 +82,7 @@
   function slug(s) { return plain(s).replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "") || "x"; }
   function first() { for (var i = 0; i < arguments.length; i++) if (arguments[i] != null && arguments[i] !== "") return arguments[i]; return null; }
   function category(v) {
-    var n = plain(v);
+    var n = plain(v); if (/ di (carne|pesce)$/.test(n)) return String(v).trim();
     if (n.indexOf("antipast") !== -1) return "Antipasti";
     if (n.indexOf("prim") !== -1) return "Primi";
     if (n.indexOf("second") !== -1 || n.indexOf("carne") !== -1) return "Secondi";

@@ -1,0 +1,237 @@
+[
+ {
+  "categoria": "Antipasti",
+  "nome": "Tagliere di salumi e formaggi",
+  "descrizione": "Selezione con miele e confetture",
+  "prezzo": 14,
+  "ordine": 1,
+  "allergeni": [
+   "latte",
+   "solfiti"
+  ],
+  "disponibile": true
+ },
+ {
+  "categoria": "Antipasti",
+  "nome": "Bruschette al pomodoro",
+  "descrizione": "Pane tostato, pomodoro, basilico",
+  "prezzo": 7,
+  "ordine": 2,
+  "allergeni": [
+   "glutine"
+  ],
+  "disponibile": true
+ },
+ {
+  "categoria": "Antipasti",
+  "nome": "Insalata di mare",
+  "descrizione": "Polpo, calamari, gamberi, sedano",
+  "prezzo": 14,
+  "ordine": 3,
+  "allergeni": [
+   "molluschi",
+   "crostacei",
+   "sedano"
+  ],
+  "disponibile": true
+ },
+ {
+  "categoria": "Primi di carne",
+  "nome": "Carbonara",
+  "descrizione": "Spaghetti, guanciale, uovo, pecorino",
+  "prezzo": 12,
+  "ordine": 4,
+  "allergeni": [
+   "glutine",
+   "uova",
+   "latte"
+  ],
+  "disponibile": true
+ },
+ {
+  "categoria": "Primi di carne",
+  "nome": "Amatriciana",
+  "descrizione": "Bucatini, guanciale, pomodoro, pecorino",
+  "prezzo": 12,
+  "ordine": 5,
+  "allergeni": [
+   "glutine",
+   "latte"
+  ],
+  "disponibile": true
+ },
+ {
+  "categoria": "Primi di pesce",
+  "nome": "Spaghetti alle vongole",
+  "descrizione": "Vongole, aglio, vino bianco",
+  "prezzo": 15,
+  "ordine": 6,
+  "allergeni": [
+   "glutine",
+   "molluschi",
+   "solfiti"
+  ],
+  "disponibile": true
+ },
+ {
+  "categoria": "Primi di pesce",
+  "nome": "Risotto ai frutti di mare",
+  "descrizione": "Riso, cozze, vongole, gamberi, brodo di pesce",
+  "prezzo": 16,
+  "ordine": 7,
+  "allergeni": [
+   "molluschi",
+   "crostacei",
+   "pesce",
+   "sedano",
+   "solfiti"
+  ],
+  "disponibile": true
+ },
+ {
+  "categoria": "Sushi",
+  "nome": "Nigiri misti (8 pz)",
+  "descrizione": "Riso, salmone, tonno, branzino",
+  "prezzo": 14,
+  "ordine": 8,
+  "allergeni": [
+   "pesce"
+  ],
+  "disponibile": true
+ },
+ {
+  "categoria": "Sushi",
+  "nome": "Uramaki salmone e avocado (8 pz)",
+  "descrizione": "Riso, alga nori, salmone, avocado, sesamo",
+  "prezzo": 12,
+  "ordine": 9,
+  "allergeni": [
+   "pesce",
+   "sesamo"
+  ],
+  "disponibile": true
+ },
+ {
+  "categoria": "Sushi",
+  "nome": "Sashimi misto (12 pz)",
+  "descrizione": "Salmone, tonno, branzino",
+  "prezzo": 18,
+  "ordine": 10,
+  "allergeni": [
+   "pesce"
+  ],
+  "disponibile": true
+ },
+ {
+  "categoria": "Secondi di carne",
+  "nome": "Tagliata di manzo",
+  "descrizione": "Con rucola e grana",
+  "prezzo": 20,
+  "ordine": 11,
+  "allergeni": [
+   "latte"
+  ],
+  "disponibile": true
+ },
+ {
+  "categoria": "Secondi di carne",
+  "nome": "Costolette di agnello",
+  "descrizione": "Alla griglia",
+  "prezzo": 18,
+  "ordine": 12,
+  "allergeni": [],
+  "disponibile": true
+ },
+ {
+  "categoria": "Secondi di pesce",
+  "nome": "Frittura di calamari e gamberi",
+  "descrizione": "Dorata e croccante",
+  "prezzo": 17,
+  "ordine": 13,
+  "allergeni": [
+   "glutine",
+   "molluschi",
+   "crostacei"
+  ],
+  "disponibile": true
+ },
+ {
+  "categoria": "Secondi di pesce",
+  "nome": "Trancio di salmone alla piastra",
+  "descrizione": "Con verdure di stagione",
+  "prezzo": 18,
+  "ordine": 14,
+  "allergeni": [
+   "pesce"
+  ],
+  "disponibile": true
+ },
+ {
+  "categoria": "Dolci",
+  "nome": "Tiramisù",
+  "descrizione": "Mascarpone, savoiardi, caffè",
+  "prezzo": 6,
+  "ordine": 15,
+  "allergeni": [
+   "glutine",
+   "uova",
+   "latte"
+  ],
+  "disponibile": true
+ },
+ {
+  "categoria": "Dolci",
+  "nome": "Panna cotta",
+  "descrizione": "Con frutti di bosco",
+  "prezzo": 6,
+  "ordine": 16,
+  "allergeni": [
+   "latte"
+  ],
+  "disponibile": true
+ },
+ {
+  "categoria": "Vini",
+  "nome": "Rosso della casa (bottiglia)",
+  "descrizione": "",
+  "prezzo": 16,
+  "ordine": 17,
+  "allergeni": [
+   "solfiti"
+  ],
+  "disponibile": true
+ },
+ {
+  "categoria": "Vini",
+  "nome": "Bianco della casa (bottiglia)",
+  "descrizione": "",
+  "prezzo": 16,
+  "ordine": 18,
+  "allergeni": [
+   "solfiti"
+  ],
+  "disponibile": true
+ },
+ {
+  "categoria": "Spumanti",
+  "nome": "Prosecco (bottiglia)",
+  "descrizione": "",
+  "prezzo": 20,
+  "ordine": 19,
+  "allergeni": [
+   "solfiti"
+  ],
+  "disponibile": true
+ },
+ {
+  "categoria": "Spumanti",
+  "nome": "Spumante metodo classico (bottiglia)",
+  "descrizione": "",
+  "prezzo": 32,
+  "ordine": 20,
+  "allergeni": [
+   "solfiti"
+  ],
+  "disponibile": true
+ }
+]

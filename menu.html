@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Menù | DUE DI PICCHE  COLLEFERRO</title>
 <meta name="description" content="Il menù di DUE DI PICCHE  a COLLEFERRO: antipasti, primi, secondi, dolci e bevande.">
-<meta name="robots" content="noindex, nofollow"><!-- togliere in produzione se la pagina deve comparire su Google -->
 <meta name="theme-color" content="#0e0d0c">
 <link rel="icon" type="image/png" href="logounico.png">
 <link rel="apple-touch-icon" href="logounico.png">
@@ -35,7 +34,7 @@ a{color:inherit}
 .meta span{display:block}
 
 /* azioni: barra fissa sul telefono, in linea da tablet in su */
-.actions{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line)}
+.actions{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:1fr;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--line)}
 .actions a{display:flex;align-items:center;justify-content:center;min-height:46px;border:1px solid var(--line);border-radius:12px;font-size:14px;font-weight:500;text-decoration:none}
 .actions a.primary{background:#b3202a;border-color:#b3202a;color:#fff}
 body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
@@ -55,6 +54,16 @@ footer p+p{margin-top:6px}
 footer a{text-underline-offset:3px}
 footer a:hover{color:var(--red)}
 @media (max-width:639px){footer{padding-bottom:calc(36px + env(safe-area-inset-bottom))}}
+#menu{padding:12px 20px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;padding:8px 0}
+.tabs button{flex:1 0 auto;min-height:44px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:none;color:inherit;font:inherit;cursor:pointer}
+.tabs button[aria-pressed=true]{background:#b3202a;border-color:#b3202a;color:#fff}
+.sub button{flex:1}
+#menu h2{margin:16px 0 4px;font:600 28px var(--serif)}
+.dish{padding:14px 0;border-bottom:1px solid var(--line)}
+.row{display:flex;justify-content:space-between;gap:12px}
+.dish h3{font-size:17px;font-weight:500}.row strong{white-space:nowrap}
+.dish p{color:var(--dim);font-size:14px}.dish small{display:block;color:var(--dim)}
 </style>
 </head>
 <body>
@@ -63,37 +72,22 @@ footer a:hover{color:var(--red)}
 <header class="head">
   <img src="logounico.png" width="104" height="104" alt="Logo DUE DI PICCHE ">
   <h1 data-i="menu">Menù</h1>
-  <p class="meta"><span>Via Porta Napoletana 1, COLLEFERRO</span><span data-i="hours">Aperti ogni sera dalle 19:00</span></p>
+  <p class="meta"><span data-i="hours">Aperti ogni sera dalle 19:00</span></p>
   <nav class="actions" aria-label="Contatti">
     <a class="primary" href="https://preenota.it/r/DUEDIPICCHE" data-i="book">Prenota un tavolo</a>
-    <a href="tel:+393389536266" data-i="call">Chiama</a>
-    <a id="wa" href="https://wa.me/393389536266" target="_blank" rel="noopener">WhatsApp</a>
   </nav>
 </header>
 
 <main>
   <div class="wrap">
-    <div data-menu-widget
-         data-source="supabase"
-         data-supabase-url="https://udvdgozontyttoeaijph.supabase.co"
-         data-supabase-key="sb_publishable_nsS-CkirN0jwrJjsGwsncw_Hya8h2Ak"
-         data-table="piatti"
-         data-select="*"
-         data-theme="auto"
-         data-accent="#b3202a"
-         data-sticky-top="0px"
-         data-error="Impossibile caricare il menù al momento. Chiamaci al +39 388 953 6266."
-         data-error-en="The menu cannot be loaded right now. Please call us on +39 388 953 6266."
-         data-error-fr="Impossible de charger le menu. Appelez-nous au +39 388 953 6266."
-         data-error-de="Die Speisekarte kann gerade nicht geladen werden. Rufen Sie uns an: +39 388 953 6266."
-         data-error-es="No se puede cargar la carta. Llámanos al +39 388 953 6266."></div>
+    <div id="menu"></div>
     <p class="note" data-i="note">Il menù può variare in base alla disponibilità stagionale degli ingredienti. Per allergie e intolleranze chiedi pure al nostro staff.</p>
+    <p class="note">Il pesce servito crudo è sottoposto ad abbattimento termico secondo la normativa. Alcuni prodotti possono essere surgelati: chiedi al nostro staff.</p>
   </div>
 </main>
 
 <footer>
-  <p>© <span id="yr">2026</span> DUE DI PICCHE  · P.IVA 15828001006</p>
-  <p>Via Porta Napoletana 1, 00038 COLLEFERRO (RM) · <a href="tel:+393389536266">+39 388 953 6266</a></p>
+  <p>© <span id="yr">2026</span> DUE DI PICCHE </p>
   <p><a href="privacy.html" data-i="privacy">Privacy e cookie</a></p>
 </footer>
 
@@ -121,7 +115,6 @@ footer a:hover{color:var(--red)}
     var l=e.detail.lang,t=T[l]||T.it;
     document.documentElement.lang=l;
     [].forEach.call(document.querySelectorAll("[data-i]"),function(n){n.textContent=t[n.dataset.i]});
-    document.getElementById("wa").href="https://wa.me/393389536266?text="+encodeURIComponent(t.wa);
     document.title=t.menu+" | DUE DI PICCHE  COLLEFERRO";
   });
   document.addEventListener("menu:theme",function(e){
@@ -131,6 +124,61 @@ footer a:hover{color:var(--red)}
   document.getElementById("yr").textContent=new Date().getFullYear();
 })();
 </script>
-<script src="menu-widget.js" defer></script>
+<!-- PIATTI: per cambiare il menù modifica solo questo elenco -->
+<script type="application/json" id="piatti">
+[
+{"categoria": "Antipasti di carne", "nome": "Tagliere di salumi e formaggi", "descrizione": "Selezione con miele e confetture", "prezzo": 14, "ordine": 1, "allergeni": ["latte", "solfiti"], "disponibile": true},
+{"categoria": "Antipasti di carne", "nome": "Bruschette al pomodoro", "descrizione": "Pane tostato, pomodoro, basilico", "prezzo": 7, "ordine": 2, "allergeni": ["glutine"], "disponibile": true},
+{"categoria": "Antipasti di pesce", "nome": "Insalata di mare", "descrizione": "Polpo, calamari, gamberi, sedano", "prezzo": 14, "ordine": 3, "allergeni": ["molluschi", "crostacei", "sedano"], "disponibile": true},
+{"categoria": "Primi di carne", "nome": "Carbonara", "descrizione": "Spaghetti, guanciale, uovo, pecorino", "prezzo": 12, "ordine": 4, "allergeni": ["glutine", "uova", "latte"], "disponibile": true},
+{"categoria": "Primi di carne", "nome": "Amatriciana", "descrizione": "Bucatini, guanciale, pomodoro, pecorino", "prezzo": 12, "ordine": 5, "allergeni": ["glutine", "latte"], "disponibile": true},
+{"categoria": "Primi di pesce", "nome": "Spaghetti alle vongole", "descrizione": "Vongole, aglio, vino bianco", "prezzo": 15, "ordine": 6, "allergeni": ["glutine", "molluschi", "solfiti"], "disponibile": true},
+{"categoria": "Primi di pesce", "nome": "Risotto ai frutti di mare", "descrizione": "Riso, cozze, vongole, gamberi, brodo di pesce", "prezzo": 16, "ordine": 7, "allergeni": ["molluschi", "crostacei", "pesce", "sedano", "solfiti"], "disponibile": true},
+{"categoria": "Sushi", "nome": "Nigiri misti (8 pz)", "descrizione": "Riso, salmone, tonno, branzino", "prezzo": 14, "ordine": 8, "allergeni": ["pesce"], "disponibile": true},
+{"categoria": "Sushi", "nome": "Uramaki salmone e avocado (8 pz)", "descrizione": "Riso, alga nori, salmone, avocado, sesamo", "prezzo": 12, "ordine": 9, "allergeni": ["pesce", "sesamo"], "disponibile": true},
+{"categoria": "Sushi", "nome": "Sashimi misto (12 pz)", "descrizione": "Salmone, tonno, branzino", "prezzo": 18, "ordine": 10, "allergeni": ["pesce"], "disponibile": true},
+{"categoria": "Secondi di carne", "nome": "Tagliata di manzo", "descrizione": "Con rucola e grana", "prezzo": 20, "ordine": 11, "allergeni": ["latte"], "disponibile": true},
+{"categoria": "Secondi di carne", "nome": "Costolette di agnello", "descrizione": "Alla griglia", "prezzo": 18, "ordine": 12, "allergeni": [], "disponibile": true},
+{"categoria": "Secondi di pesce", "nome": "Frittura di calamari e gamberi", "descrizione": "Dorata e croccante", "prezzo": 17, "ordine": 13, "allergeni": ["glutine", "molluschi", "crostacei"], "disponibile": true},
+{"categoria": "Secondi di pesce", "nome": "Trancio di salmone alla piastra", "descrizione": "Con verdure di stagione", "prezzo": 18, "ordine": 14, "allergeni": ["pesce"], "disponibile": true},
+{"categoria": "Dolci", "nome": "Tiramisù", "descrizione": "Mascarpone, savoiardi, caffè", "prezzo": 6, "ordine": 15, "allergeni": ["glutine", "uova", "latte"], "disponibile": true},
+{"categoria": "Dolci", "nome": "Panna cotta", "descrizione": "Con frutti di bosco", "prezzo": 6, "ordine": 16, "allergeni": ["latte"], "disponibile": true},
+{"categoria": "Vini", "nome": "Rosso della casa (bottiglia)", "descrizione": "", "prezzo": 16, "ordine": 17, "allergeni": ["solfiti"], "disponibile": true},
+{"categoria": "Vini", "nome": "Bianco della casa (bottiglia)", "descrizione": "", "prezzo": 16, "ordine": 18, "allergeni": ["solfiti"], "disponibile": true},
+{"categoria": "Spumanti", "nome": "Prosecco (bottiglia)", "descrizione": "", "prezzo": 20, "ordine": 19, "allergeni": ["solfiti"], "disponibile": true},
+{"categoria": "Spumanti", "nome": "Spumante metodo classico (bottiglia)", "descrizione": "", "prezzo": 32, "ordine": 20, "allergeni": ["solfiti"], "disponibile": true}
+]
+</script>
+<script>
+(function(){
+  var all=JSON.parse(document.getElementById("piatti").textContent).filter(function(p){return p.disponibile!==false})
+    .sort(function(a,b){return a.ordine-b.ordine});
+  var tabs=["Antipasti","Primi","Sushi","Secondi","Dolci","Vini","Spumanti"], tab=tabs[0], sub="carne";
+  var root=document.getElementById("menu");
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+  function bar(c,list,cur,pick){var n=el("div",c);list.forEach(function(v){
+    var b=el("button","",v.charAt(0).toUpperCase()+v.slice(1));b.type="button";b.setAttribute("aria-pressed",v===cur);
+    b.onclick=function(){pick(v);draw()};n.appendChild(b)});return n}
+  function draw(){
+    root.textContent="";
+    root.appendChild(bar("tabs",tabs,tab,function(v){tab=v;sub="carne"}));
+    var split=all.some(function(p){return p.categoria.indexOf(tab+" di ")===0});
+    if(split)root.appendChild(bar("tabs sub",["carne","pesce"],sub,function(v){sub=v}));
+    var name=split?tab+" di "+sub:tab;
+    root.appendChild(el("h2","",name));
+    all.filter(function(p){return p.categoria===name}).forEach(function(p){
+      var a=p.allergeni||[], frozen=a.indexOf("surgelato")>-1, d=el("article","dish"), r=el("div","row");
+      r.appendChild(el("h3","",p.nome+(frozen?" *":"")));
+      r.appendChild(el("strong","","€ "+Number(p.prezzo).toFixed(2).replace(".",",")));
+      d.appendChild(r);
+      if(p.descrizione)d.appendChild(el("p","",p.descrizione));
+      var l=a.filter(function(k){return k!=="surgelato"});
+      if(l.length)d.appendChild(el("small","","Allergeni: "+l.join(", ")));
+      if(frozen)d.appendChild(el("small","","* prodotto surgelato"));
+      root.appendChild(d)});
+  }
+  draw();
+})();
+</script>
 </body>
 </html>
