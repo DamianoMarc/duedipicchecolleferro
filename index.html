@@ -39,7 +39,7 @@
  "name": "DUE DI PICCHE ",
  "alternateName": "DUE DI PICCHE  COLLEFERRO",
  "description": "RISTORANTE a COLLEFERRO (RM) con cucina italiana e romana, piatti alla piastra e proposte vegetariane. Aperto ogni sera dalle 19:00.",
- "slogan": "due di picche",
+ "slogan": "Il piacere della cucina",
  "url": "https://DUE DI PICCHErestaurant.netlify.app/",
  "image": [
   "https://DUE DI PICCHErestaurant.netlify.app/og-image.jpg",
@@ -187,6 +187,7 @@
 <section class="hero">
  <img class="hero-img" src="images/ciccia2.webp" alt="Tavola apparecchiata con carne alla piastra da DUE DI PICCHE , COLLEFERRO" width="1600" height="1000" fetchpriority="high"/>
  <div class="wrap hero-copy">
+  <img class="hero-logo" src="logounico.png" width="180" height="180" alt="Logo DUE DI PICCHE"/>
   <p class="kicker">COLLEFERRO, Roma</p>
   <h1>DUE DI PICCHE <em>COLLEFERRO</em></h1>
   <p class="claim">DUE DI PICCHE</p>
@@ -297,5 +298,27 @@
 
 <script src="js/main.js"></script>
 <script src="js/cookie-analytics.js"></script>
+<style>
+.hero-logo{display:block;width:clamp(150px,44vw,220px);height:auto;aspect-ratio:1;margin:0 auto 28px;border-radius:50%}
+.logo-fly{position:fixed;left:0;top:0;z-index:901;border-radius:50%;pointer-events:none;transform-origin:0 0;margin:0}
+@media (min-width:390px) and (max-width:899px){.nav-inner{position:relative}.nav-inner>a[aria-label]{position:absolute;left:50%;transform:translateX(-50%);display:flex}}
+</style>
+<script>
+(function(){
+  var big=document.querySelector(".hero-logo"), small=document.querySelector(".nav .nav-logo");
+  if(!big||!small||matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+  var fly=big.cloneNode(); fly.className="logo-fly"; fly.alt=""; document.body.appendChild(fly);
+  big.style.visibility="hidden"; small.style.opacity="0";
+  function move(){
+    var a=big.getBoundingClientRect(), b=small.getBoundingClientRect();
+    var start=a.top+window.scrollY, dist=Math.max(start-b.top,1);
+    var p=Math.min(Math.max(window.scrollY/dist,0),1);
+    var w=a.width+(b.width-a.width)*p;
+    fly.style.width=fly.style.height=a.width+"px";
+    fly.style.transform="translate("+(a.left+(b.left-a.left)*p)+"px,"+(start+(b.top-start)*p)+"px) scale("+(w/a.width)+")";
+  }
+  addEventListener("scroll",move,{passive:true}); addEventListener("resize",move); addEventListener("load",move); move();
+})();
+</script>
 </body>
 </html>
